@@ -4,7 +4,7 @@
 > **不稳定，不建议使用。** Cursor Agent / Codex 升级后挂钩容易失效，自动换模型不可靠。请不要新装；已经装过的请卸载。
 
 [![CI](https://github.com/x0c/agent-auto-model/actions/workflows/test.yml/badge.svg)](https://github.com/x0c/agent-auto-model/actions/workflows/test.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 语言：[English](README.md) | 简体中文
 
@@ -222,4 +222,4 @@ agent-auto-model config reset
 
 ## License
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE)

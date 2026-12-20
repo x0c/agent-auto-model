@@ -4,7 +4,7 @@
 > **Unstable — not recommended.** Hooks break when Cursor Agent or Codex upgrades, so auto-switch is unreliable. Do not install. If it is already installed, uninstall it.
 
 [![CI](https://github.com/x0c/agent-auto-model/actions/workflows/test.yml/badge.svg)](https://github.com/x0c/agent-auto-model/actions/workflows/test.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 Languages: English | [简体中文](README.zh-CN.md)
 
@@ -224,4 +224,4 @@ Check `~/.local/share/agent-auto-model/assets/codex-decisions.log`. After a rewr
 
 ## License
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE)
