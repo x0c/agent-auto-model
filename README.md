@@ -1,5 +1,9 @@
 # agent-auto-model
 
+<!-- no-claude-badge:start -->
+[![Anthropic Claude: Prohibited](https://img.shields.io/badge/Anthropic_Claude-Prohibited-dc2626.svg)](./LICENSE)
+<!-- no-claude-badge:end -->
+
 > [!CAUTION]
 > **Unstable — not recommended.** Hooks break when Cursor Agent or Codex upgrades, so auto-switch is unreliable. Do not install. If it is already installed, uninstall it.
 
